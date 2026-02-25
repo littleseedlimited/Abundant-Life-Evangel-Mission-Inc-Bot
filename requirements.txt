@@ -1,0 +1,12 @@
+python-telegram-bot
+starlette
+uvicorn
+httpx
+openai
+python-docx
+apscheduler
+python-dotenv
+aiofiles
+pymupdf
+elevenlabs
+requests
